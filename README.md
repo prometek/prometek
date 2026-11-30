@@ -5,14 +5,20 @@
   </picture>
 </a>
 
-I build AI, data and web products from first prototype to production, for startups and teams, based in Toulouse and working remotely.
-
-[Portfolio](https://[TON-PORTFOLIO]) · [Contact me](mailto:[TON-EMAIL]) · [Book a call](https://[LIEN-RDV])
-
-**Backend**: Python, FastAPI, PostgreSQL, Rust  
-**Frontend**: TypeScript, React, Next.js  
-**Data & AI**: LLM, Agents, MCP, RAG  
-**Workflow**: Docker, CI/CD, Claude Code
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <p>I build AI, data and web products from first prototype to production, for startups and teams, based in Toulouse and working remotely.</p>
+      <p><a href="https://[TON-PORTFOLIO]">Portfolio</a> · <a href="mailto:[TON-EMAIL]">Contact me</a> · <a href="https://[LIEN-RDV]">Book a call</a></p>
+    </td>
+    <td valign="top" width="50%">
+      <b>Backend</b>: Python, FastAPI, PostgreSQL, Rust<br>
+      <b>Frontend</b>: TypeScript, React, Next.js<br>
+      <b>Data &amp; AI</b>: LLM, Agents, MCP, RAG<br>
+      <b>Workflow</b>: Docker, CI/CD, Claude Code
+    </td>
+  </tr>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.png">
