@@ -5,4 +5,6 @@
   </picture>
 </a>
 
-[Portfolio](https://[TON-PORTFOLIO]) · [Contact me](mailto:[TON-EMAIL]) · [Book a call](https://[LIEN-RDV])
+<p align="center">
+  <a href="https://[TON-PORTFOLIO]">Portfolio</a> · <a href="mailto:[TON-EMAIL]">Contact me</a> · <a href="https://[LIEN-RDV]">Book a call</a>
+</p>
